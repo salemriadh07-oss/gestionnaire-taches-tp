@@ -18,3 +18,6 @@ Projet réalisé dans le cadre du TP CN3 GitHub afin de pratiquer la gestion de 
 - Git / GitHub
 - VS Code
 - Java
+## Utilisation
+- Compilation : `javac *.java`
+- Execution : `java Main`
